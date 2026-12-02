@@ -77,7 +77,7 @@ int main(int argc, char *argv[]) {
 			policydb_destroy(&policy);
 			return 1;
 		}
-		if (ebitmap_set_bit(&policy.permissive_map, domain->s.value - 1, 1) != 0) {
+		if (ebitmap_set_bit(&policy.permissive_map, domain->s.value, 1) != 0) {
 			fprintf(stderr, "Unable to mark SELinux domain %s permissive\n", argv[index]);
 			policydb_destroy(&policy);
 			return 1;
