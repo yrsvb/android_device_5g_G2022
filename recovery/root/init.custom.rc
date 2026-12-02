@@ -8,3 +8,5 @@ on early-init
 # device-mapper ioctls and dynamic-partition mounts are not blocked by SELinux.
 on boot
     write /sys/fs/selinux/enforce 0
+    mkdir /dev/block/by-name 0770 root root
+    symlink /dev/block/mmcblk0p61 /dev/block/by-name/super
