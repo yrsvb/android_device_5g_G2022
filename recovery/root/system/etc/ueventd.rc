@@ -68,6 +68,10 @@ subsystem dma_heap
 /dev/usb_accessory        0660   root       usb
 /dev/tun                  0660   system     vpn
 
+# Recovery must be able to use the device-mapper for super/logical partitions.
+/dev/device-mapper        0666   root       root
+/dev/block/dm-*           0660   root       root
+
 # CDMA radio interface MUX
 /dev/ppp                  0660   radio      vpn
 
