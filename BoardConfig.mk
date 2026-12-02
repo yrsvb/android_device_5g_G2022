@@ -148,6 +148,7 @@ TW_DEFAULT_LANGUAGE := zh_CN
 TW_USE_TOOLBOX := true
 TW_INCLUDE_CRYPTO := true
 TW_INCLUDE_CRYPTO_FBE := true
+TW_INCLUDE_LOGICAL := system system_ext vendor product vendor_dlkm
 # The factory vendor ramdisk is retained under /vendor for Trusty/KeyMint and
 # display dependencies that are needed before dynamic partitions are mounted.
 TW_EMBEDDED_VENDOR_LIBS := true
