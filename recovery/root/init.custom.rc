@@ -3,3 +3,8 @@
 # boot and does not modify the normal Android boot/vendor_boot command line.
 on early-init
     write /sys/fs/selinux/enforce 0
+
+# TWRP may load its own policy after early-init. Keep recovery permissive so
+# device-mapper ioctls and dynamic-partition mounts are not blocked by SELinux.
+on boot
+    write /sys/fs/selinux/enforce 0
